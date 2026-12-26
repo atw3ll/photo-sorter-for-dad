@@ -3,7 +3,7 @@ Currently supported platforms is Windows, requires manual download of exiftool f
 
 #### Setup
 
-* Download program files from releases.
+* Download latest file from releases.
 * Extract zip archive
 * Download [exiftool](https://exiftool.org/).
 * Extract the exiftool zip file and copy the unzipped folder into the bin folder

@@ -5,6 +5,6 @@ Currently supported platforms is Windows, requires manual download of exiftool f
 
 * Download program files from releases.
 * Extract zip archive
-* Go into extracted folder, right click and make a new folder called "bin"
-* Download [exiftool](https://exiftool.org/). Extract the zip file and copy the unzipped folder into bin
+* Download [exiftool](https://exiftool.org/).
+* Extract the exiftool zip file and copy the unzipped folder into the bin folder
 * Click run.bat to execute the program.
